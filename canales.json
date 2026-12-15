@@ -1,0 +1,29 @@
+{
+  "epgUrl": "https://githubusercontent.com",
+  "canales": [
+    {
+      "id": "canal_1",
+      "nombre": "Canal Directo 24h",
+      "categoria": "Canales TV",
+      "logo": "https://r2.dev",
+      "url": "https://servidor-ejemplo.com",
+      "formato": "m3u8"
+    },
+    {
+      "id": "canal_2",
+      "nombre": "Stream en Directo Web",
+      "categoria": "Directos Web",
+      "logo": "https://r2.dev",
+      "url": "http://servidor-ejemplo.com",
+      "formato": "url_directa"
+    },
+    {
+      "id": "pelicula_1",
+      "nombre": "Cine Acción HD",
+      "categoria": "Películas",
+      "logo": "https://r2.dev",
+      "url": "https://servidor-ejemplo.com",
+      "formato": "mkv"
+    }
+  ]
+}
