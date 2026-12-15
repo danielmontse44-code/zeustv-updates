@@ -1,0 +1,16 @@
+#EXTM3U url-tvg="https://githubusercontent.com"
+
+#EXTINF:-1 tvg-id="directo1" tvg-logo="" group-title="Directos Web",Canal Directo Internet (URL limpia)
+https://ejemplo.com
+
+#EXTINF:-1 tvg-id="directo2" tvg-logo="" group-title="Directos Web",Emisión en vivo por puerto
+http://192.0.2
+
+#EXTINF:-1 tvg-id="hls1" tvg-logo="" group-title="Canales TV",Canal HLS (M3U8)
+https://servidor-ejemplo.com
+
+#EXTINF:-1 tvg-id="iptv1" tvg-logo="" group-title="Canales TV",Canal IPTV (TS)
+http://servidor-ejemplo.com
+
+#EXTINF:-1 tvg-id="cine1" tvg-logo="" group-title="Películas",Película (MP4 / MKV)
+https://servidor-ejemplo.com
